@@ -1,0 +1,10 @@
+# Compiled executables
+orderbook
+a.out
+*.o
+
+# macOS system files
+.DS_Store
+
+# VSCode settings
+.vscode/
